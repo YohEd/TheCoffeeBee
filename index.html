@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Coffee Bee - Premium Cafe in Liloan, Cebu</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="images/tcblogo.jpg" alt="The Coffee Bee Logo" class="logo-image">
+                <span class="cafe-name">The Coffee Bee</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#entertainment" class="nav-link">Entertainment</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#visit" class="nav-link">Visit Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to The Coffee Bee</h1>
+            <p class="hero-subtitle">Your Cozy Retreat for High-Octane Flavor and Fun</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="document.getElementById('visit').scrollIntoView({behavior: 'smooth'})">Find Us</button>
+                <button class="btn btn-secondary" onclick="document.getElementById('entertainment').scrollIntoView({behavior: 'smooth'})">Entertainment</button>
+            </div>
+        </div>
+        <div class="hero-image-bg">
+            <img src="images/cafewow.jpg" alt="The Coffee Bee Cafe">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About The Coffee Bee</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="icon">☕</div>
+                    <h3>Authentic Vietnamese Coffee</h3>
+                    <p>Experience the rich, bold flavors of traditional Vietnamese brewing methods</p>
+                </div>
+                <div class="about-card">
+                    <div class="icon">🍵</div>
+                    <h3>Fresh Local Iced Teas</h3>
+                    <p>Crafted with the finest local ingredients for a unique taste experience</p>
+                </div>
+                <div class="about-card">
+                    <div class="icon">🏁</div>
+                    <h3>F1 Racing Simulator</h3>
+                    <p>The perfect pit stop for every racing fan – enjoy coffee while racing</p>
+                </div>
+            </div>
+            <p class="about-description">
+                The newest café experience in Liloan, where we combine exceptional coffee and innovative drinks with thrilling entertainment. Whether you need a powerful caffeine boost, a cozy spot to relax, or a high-speed racing session, The Coffee Bee is your perfect destination.
+            </p>
+        </div>
+    </section>
+
+    <!-- Entertainment Section -->
+    <section id="entertainment" class="entertainment">
+        <div class="container">
+            <h2>Entertainment & Activities</h2>
+            <p class="section-intro">More than just coffee! Experience exciting entertainment options at The Coffee Bee.</p>
+
+            <!-- F1 Racing Simulator -->
+            <div class="entertainment-feature">
+                <div class="feature-image">
+                    <img src="images/racingsim2.jpg" alt="F1 Racing Simulator">
+                </div>
+                <div class="feature-content">
+                    <h3>🏎️ F1 Racing Simulator</h3>
+                    <p>Feel the adrenaline rush with our state-of-the-art F1 and Rally racing simulator. Whether you're a seasoned racing fan or just looking for thrilling entertainment, our simulator offers an immersive experience on realistic tracks.</p>
+                    <ul class="feature-list">
+                        <li>✓ Realistic F1 & Rally racing experience</li>
+                        <li>✓ Competitive leaderboards</li>
+                        <li>✓ Perfect for groups and events</li>
+                        <li>✓ Enjoy coffee while you race</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Arcade Claw Machine -->
+            <div class="entertainment-feature entertainment-reverse">
+                <div class="feature-image">
+                    <img src="images/clawmachine11.jpg" alt="Arcade Claw Machine">
+                </div>
+                <div class="feature-content">
+                    <h3>🎮 Arcade Claw Machine</h3>
+                    <p>Test your skills and try your luck with our exciting arcade claw machines! Win fun prizes while sipping on your favorite beverage. Great for families, friends, and anyone looking for some nostalgic arcade fun.</p>
+                    <ul class="feature-list">
+                        <li>✓ Fun arcade claw machine games</li>
+                        <li>✓ Win exciting prizes</li>
+                        <li>✓ Family-friendly entertainment</li>
+                        <li>✓ Perfect for casual play</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Pickleball Court -->
+            <div class="entertainment-feature">
+                <div class="feature-image">
+                    <img src="images/pickleball.jpg" alt="Pickleball Court">
+                </div>
+                <div class="feature-content">
+                    <h3>🏸 Pickleball Court</h3>
+                    <p>Looking for an active experience? Challenge your friends to a game of pickleball on our dedicated court! It's a fun, fast-paced sport that's easy to learn but exciting to play. Great for all skill levels and ages.</p>
+                    <ul class="feature-list">
+                        <li>✓ Full-size pickleball court</li>
+                        <li>✓ Fun for all skill levels</li>
+                        <li>✓ Great group activity</li>
+                        <li>✓ Refreshments nearby</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2>Our Menu</h2>
+
+            <!-- Menu Category: Espresso Based -->
+            <div class="menu-category">
+                <h3 class="category-title">Espresso Based</h3>
+                <div class="menu-items-grid">
+                    <div class="menu-product">
+                        <div class="product-header">
+                            <h4>Americano</h4>
+                            <span class="price">₱80.00</span>
+                        </div>
+                        <p class="description">Espresso with water</p>
+                    </div>
+                    <div class="menu-product">
+                        <div class="product-header">
+                            <h4>Cappucino</h4>
+                            <span class="price">₱100.00</span>
+                        </div>
+                        <p class="description">Espresso, steamed milk and milk foam</p>
+                    </div>
+                    <div class="menu-product">
+                        <div class="product-header">
+                            <h4>Latte</h4>
+                            <span class="price">₱100.00</span>
+                        </div>
+                        <p class="description">Espresso, steamed milk and thin milk foam</p>
+                    </div>
+                    <div class="menu-product">
+                        <div class="product-header">
+                            <h4>Mocha</h4>
+                            <span class="price">₱115.00</span>
+                        </div>
+                        <p class="description">Chocolate with espresso, steamed milk and milk foam</p>
+                    </div>
+                    <div class="menu-product">
+                        <div class="product-header">
+                            <h4>Caramel Macchiato</h4>
+                            <span class="price">₱115.00</span>
+                        </div>
+                        <p class="description">Creamy caramel dripped milk and espresso</p>
+                    </div>
+                    <div class="menu-product">
+                        <div class="product-header">
+                            <h4>Spanish</h4>
+                            <span class="price">₱115.00</span>
+                        </div>
+                        <p class="description">Sweet creamy espresso dripped milk</p>
+                    </div>
+                    <div class="menu-product">
+                        <div class="product-header">
+                            <h4>Turtle Latte</h4>
+                            <span class="price">₱115.00</span>
+                        </div>
+                        <p class="description">Chocolate and peanut flavored espresso with milk</p>
+                    </div>
+                    <div class="menu-product">
+                        <div class="product-header">
+                            <h4>Vanilla Bean</h4>
+                            <span class="price">₱115.00</span>
+                        </div>
+                        <p class="description">Vanilla flavored espresso with milk</p>
+                    </div>
+                    <div class="menu-product">
+                        <div class="product-header">
+                            <h4>White Mocha</h4>
+                            <span class="price">₱115.00</span>
+                        </div>
+                        <p class="description">White chocolate flavored espresso with milk</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Menu Category: Signature -->
+            <div class="menu-category">
+                <h3 class="category-title">Signature</h3>
+                <div class="menu-items-grid">
+                    <div class="menu-product">
+                        <div class="product-header">
+                            <h4>Eiblock</h4>
+                            <span class="price">₱160.00</span>
+                        </div>
+                        <p class="description">The coffee bee's original recipe of creamy milk and espresso</p>
+                    </div>
+                    <div class="menu-product">
+                        <div class="product-header">
+                            <h4>Barista Drink</h4>
+                            <span class="price">₱160.00</span>
+                        </div>
+                        <p class="description">Our signature drink of strong espresso, milk and hazelnut</p>
+                    </div>
+                    <div class="menu-product">
+                        <div class="product-header">
+                            <h4>Honey-B Latte</h4>
+                            <span class="price">₱200.00</span>
+                        </div>
+                        <p class="description">Our very own drink made with milk, espresso and honey</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Menu Category: Viet Series -->
+            <div class="menu-category">
+                <h3 class="category-title">Viet Series</h3>
+                <div class="menu-items-grid">
+                    <div class="menu-product">
+                        <div class="product-header">
+                            <h4>Ca Phê Sũa Dà</h4>
+                            <span class="price">₱100.00</span>
+                        </div>
+                        <p class="description">Condensed milk, milk and espresso</p>
+                    </div>
+                    <div class="menu-product">
+                        <div class="product-header">
+                            <h4>Bac Xiu (White Coffee)</h4>
+                            <span class="price">₱110.00</span>
+                        </div>
+                        <p class="description">Condensed milk, milk and espresso</p>
+                    </div>
+                    <div class="menu-product">
+                        <div class="product-header">
+                            <h4>Ca Phê Muối (Salted)</h4>
+                            <span class="price">₱110.00</span>
+                        </div>
+                        <p class="description">Salted cream, milk and espresso</p>
+                    </div>
+                    <div class="menu-product">
+                        <div class="product-header">
+                            <h4>Ca Phê Den Dà (Black Iced)</h4>
+                            <span class="price">₱100.00</span>
+                        </div>
+                        <p class="description">Strong, simple black coffee</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Menu Category: Frappe Coffee Based -->
+            <div class="menu-category">
+                <h3 class="category-title">Frappe Coffee Based</h3>
+                <div class="menu-items-grid">
+                    <div class="menu-product">
+                        <div class="product-header">
+                            <h4>Mocha Frappe</h4>
+                            <span class="price">₱140.00</span>
+                        </div>
+                    </div>
+                    <div class="menu-product">
+                        <div class="product-header">
+                            <h4>Caramel Frappe</h4>
+                            <span class="price">₱140.00</span>
+                        </div>
+                    </div>
+                    <div class="menu-product">
+                        <div class="product-header">
+                            <h4>Turtle Frappe</h4>
+                            <span class="price">₱140.00</span>
+                        </div>
+                    </div>
+                    <div class="menu-product">
+                        <div class="product-header">
+                            <h4>Caramel Crunch</h4>
+                            <span class="price">₱140.00</span>
+                        </div>
+                    </div>
+                    <div class="menu-product">
+                        <div class="product-header">
+                            <h4>Matcha Frappe</h4>
+                            <span class="price">₱160.00</span>
+                        </div>
+                    </div>
+                    <div class="menu-product">
+                        <div class="product-header">
+                            <h4>Minty Mocha</h4>
+                            <span class="price">₱140.00</span>
+                        </div>
+                    </div>
+                    <div class="menu-product">
+                        <div class="product-header">
+                            <h4>White Mocha</h4>
+                            <span class="price">₱140.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Menu Category: Frappe Non Coffee -->
+            <div class="menu-category">
+                <h3 class="category-title">Frappe Non Coffee</h3>
+                <div class="menu-items-grid">
+                    <div class="menu-product">
+                        <div class="product-header">
+                            <h4>Strawberry</h4>
+                            <span class="price">₱140.00</span>
+                        </div>
+                    </div>
+                    <div class="menu-product">
+                        <div class="product-header">
+                            <h4>Chocolate</h4>
+                            <span class="price">₱140.00</span>
+                        </div>
+                    </div>
+                    <div class="menu-product">
+                        <div class="product-header">
+                            <h4>Caramel</h4>
+                            <span class="price">₱140.00</span>
+                        </div>
+                    </div>
+                    <div class="menu-product">
+                        <div class="product-header">
+                            <h4>Cookies And Cream</h4>
+                            <span class="price">₱160.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Menu Category: Yogurt Series -->
+            <div class="menu-category">
+                <h3 class="category-title">Yogurt Series</h3>
+                <div class="menu-items-grid">
+                    <div class="menu-product">
+                        <div class="product-header">
+                            <h4>Strawberry</h4>
+                            <span class="price">₱150.00</span>
+                        </div>
+                    </div>
+                    <div class="menu-product">
+                        <div class="product-header">
+                            <h4>Mango</h4>
+                            <span class="price">₱150.00</span>
+                        </div>
+                    </div>
+                    <div class="menu-product">
+                        <div class="product-header">
+                            <h4>Blueberry</h4>
+                            <span class="price">₱150.00</span>
+                        </div>
+                    </div>
+                    <div class="menu-product">
+                        <div class="product-header">
+                            <h4>Mix Berries</h4>
+                            <span class="price">₱150.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Menu Category: Coffee -->
+            <div class="menu-category">
+                <h3 class="category-title">Coffee</h3>
+                <div class="menu-items-grid">
+                    <div class="menu-product">
+                        <div class="product-header">
+                            <h4>Americano</h4>
+                            <span class="price">₱80.00</span>
+                        </div>
+                    </div>
+                    <div class="menu-product">
+                        <div class="product-header">
+                            <h4>Latte</h4>
+                            <span class="price">₱100.00</span>
+                        </div>
+                    </div>
+                    <div class="menu-product">
+                        <div class="product-header">
+                            <h4>Cappuccino</h4>
+                            <span class="price">₱100.00</span>
+                        </div>
+                    </div>
+                    <div class="menu-product">
+                        <div class="product-header">
+                            <h4>Mocha</h4>
+                            <span class="price">₱110.00</span>
+                        </div>
+                    </div>
+                    <div class="menu-product">
+                        <div class="product-header">
+                            <h4>Caramel Macchiato</h4>
+                            <span class="price">₱110.00</span>
+                        </div>
+                    </div>
+                    <div class="menu-product">
+                        <div class="product-header">
+                            <h4>Spanish</h4>
+                            <span class="price">₱110.00</span>
+                        </div>
+                    </div>
+                    <div class="menu-product">
+                        <div class="product-header">
+                            <h4>Vanilla Bean</h4>
+                            <span class="price">₱110.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Menu Category: Matcha Series -->
+            <div class="menu-category">
+                <h3 class="category-title">Matcha Series</h3>
+                <div class="menu-items-grid">
+                    <div class="menu-product">
+                        <div class="product-header">
+                            <h4>Pure Matcha</h4>
+                            <span class="price">₱100.00</span>
+                        </div>
+                    </div>
+                    <div class="menu-product">
+                        <div class="product-header">
+                            <h4>Mango Matcha</h4>
+                            <span class="price">₱140.00</span>
+                        </div>
+                    </div>
+                    <div class="menu-product">
+                        <div class="product-header">
+                            <h4>Strawberry Matcha</h4>
+                            <span class="price">₱140.00</span>
+                        </div>
+                    </div>
+                    <div class="menu-product">
+                        <div class="product-header">
+                            <h4>Dirty Matcha</h4>
+                            <span class="price">₱140.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Menu Category: Iced Tea -->
+            <div class="menu-category">
+                <h3 class="category-title">Iced Tea</h3>
+                <div class="menu-items-grid">
+                    <div class="menu-product">
+                        <div class="product-header">
+                            <h4>Kiwi Iced Tea</h4>
+                            <span class="price">₱110.00</span>
+                        </div>
+                    </div>
+                    <div class="menu-product">
+                        <div class="product-header">
+                            <h4>Cucumber Iced Tea</h4>
+                            <span class="price">₱110.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Visit Us Section -->
+    <section id="visit" class="visit">
+        <div class="container">
+            <h2>Visit The Coffee Bee</h2>
+            <div class="visit-grid">
+                <div class="visit-card">
+                    <h3>📍 Location</h3>
+                    <p>Purok Kawayan Tayud<br>Liloan, 6002 Cebu<br>Philippines</p>
+                </div>
+                <div class="visit-card">
+                    <h3>🕐 Hours</h3>
+                    <p>Monday - Sunday<br>11:00 AM - 10:00 PM<br>Open Daily</p>
+                </div>
+                <div class="visit-card">
+                    <h3>📞 Contact</h3>
+                    <p><a href="tel:+639914403283">0991 440 3283</a><br>Call for reservations<br>& inquiries</p>
+                </div>
+                <div class="visit-card">
+                    <h3>💰 Price Range</h3>
+                    <p>₱1 - ₱500<br>Budget-Friendly Options<br>Available for All</p>
+                </div>
+            </div>
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3921.7849456734537!2d123.9887155!3d10.3837929!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33a9bdc50b013567%3A0x10e668f6a740c692!2sThe%20Coffee%20Bee%20(TCB)!5e0!3m2!1sen!2sph!4v1713792000000" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="cta">
+        <div class="container">
+            <h2>Ready for Your Next Caffeine Fix?</h2>
+            <p>Join us at The Coffee Bee and experience the ultimate combination of great coffee and thrilling entertainment.</p>
+            <a href="tel:+639914403283" class="btn btn-primary btn-large">Call Now</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 The Coffee Bee (TCB). All rights reserved.</p>
+            <p>Purok Kawayan Tayud, Liloan, 6002 Cebu | 0991 440 3283</p>
+            <div class="social-links">
+                <a href="https://www.facebook.com/profile.php?id=61584798081700" class="social-link" target="_blank">Facebook</a>
+                <a href="https://www.instagram.com/thecoffee.bee/" class="social-link" target="_blank">Instagram</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
